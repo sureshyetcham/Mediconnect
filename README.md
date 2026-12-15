@@ -6,6 +6,8 @@ An MCA-level full-stack project:
 - **Database:** PostgreSQL via Django ORM  - **AI:** Pandas + Scikit-learn
 - **Deployment:** Render (`render.yaml`)
 
+Live Demo: https://mediconnect-ysdq.onrender.com
+
 Two user roles: **patients** (register, find doctors, book appointments, view
 their medical timeline and prescriptions) and **doctors** (manage their
 availability, view patients they have an appointment with, add consultations
