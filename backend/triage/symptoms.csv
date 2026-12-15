@@ -1,0 +1,33 @@
+text,specialization
+fever and body ache,general-medicine
+cold cough and sore throat,general-medicine
+headache and tiredness,general-medicine
+stomach pain and vomiting,general-medicine
+loose motions and weakness,general-medicine
+viral fever with chills,general-medicine
+dizziness and fatigue,general-medicine
+acidity and indigestion,general-medicine
+chest pain while walking,cardiology
+heart racing and palpitations,cardiology
+high blood pressure,cardiology
+breathless when climbing stairs,cardiology
+tightness in chest,cardiology
+irregular heartbeat,cardiology
+swelling in legs with breathlessness,cardiology
+chest heaviness and sweating,cardiology
+itchy skin rash,dermatology
+acne and pimples on face,dermatology
+hair fall and dandruff,dermatology
+red patches on skin,dermatology
+dry flaky skin,dermatology
+fungal infection on feet,dermatology
+dark spots and pigmentation,dermatology
+hives and itching,dermatology
+my child has fever,pediatrics
+baby is not feeding well,pediatrics
+child has cough and cold,pediatrics
+infant crying continuously,pediatrics
+vaccination for my baby,pediatrics
+my son has stomach ache,pediatrics
+daughter has rash and fever,pediatrics
+child growth and weight concern,pediatrics
