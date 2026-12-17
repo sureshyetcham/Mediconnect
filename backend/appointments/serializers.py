@@ -8,7 +8,7 @@ class DoctorAvailabilitySerializer(serializers.ModelSerializer):
     class Meta:
         model = DoctorAvailability
         fields = ("id", "doctor", "weekday", "start_time", "end_time", "slot_minutes", "is_active")
-        read_only_fields = ("id",)
+        read_only_fields = ("id", "doctor")
 
 
 class AppointmentSerializer(serializers.ModelSerializer):
