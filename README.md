@@ -13,17 +13,7 @@ Patients find doctors and book appointments, doctors manage their availability a
 
 ---
 
-## Screenshots
 
-| Login | Patient dashboard |
-|---|---|
-| ![Login](docs/screenshots/login.png) | ![Patient dashboard](docs/screenshots/patient-dashboard.png) |
-
-| AI symptom checker | Doctor availability |
-|---|---|
-| ![Symptom checker](docs/screenshots/symptom-checker.png) | ![Availability](docs/screenshots/availability.png) |
-
----
 
 ## Features
 
