@@ -24,6 +24,15 @@ Patients find doctors and book appointments, doctors manage their availability a
 | ![Symptom checker](docs/screenshots/symptom-checker.png) | ![Availability](docs/screenshots/availability.png) |
 
 ---
+| Admin login |
+|---|
+| ![Admin login](docs/screenshots/admin-login.png) |
+
+| Admin panel |
+|---|
+| ![Admin panel](docs/screenshots/admin-panel.png) |
+
+---
 
 ## Features
 
